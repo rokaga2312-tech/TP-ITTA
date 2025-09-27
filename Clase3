@@ -1,0 +1,23 @@
+"""""
+contar= 100
+while contar < 200:
+    contar = contar + 1
+    print (contar)
+
+
+contar = 0 
+while contar == contar:
+    contar = contar + 1
+    print (contar)
+
+
+while True:
+    respuesta = input("quiere finalizar si/no: ")
+    if respuesta == "si":
+        break
+"""""
+
+numero = int (input ("ingrese un numero:   "))
+for multi in range (numero,10,numero*numero):
+    
+

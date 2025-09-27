@@ -1,0 +1,19 @@
+#meter numero del 1 al 35
+#lista = []
+
+#for numero in range (1,36):
+ #       lista.append(numero)
+
+#print(lista)
+
+#lista["a","b","c"]
+#for indice in range (0, lin (lista)):
+ #   print(lista)
+
+palabra=input("ingrese una palabra")
+lista = []
+for indice in range(0,len(palabra)):
+    letra=palabra[indice]
+    lista.append(letra)
+print(lista)
+

@@ -1,0 +1,14 @@
+numero = int ( input  (" Ingrese un numero "))
+if numero == 1000:
+    print ("Ganaste un prenmio")
+
+#consigna 2#
+numero_1 = int (input ("Ingrese primer numero"))
+numero_2 = int (input (" Ingrese segundo numero"))
+if numero_1 > numero_2:
+    print ("El numero 1 es mayor que el numero 2")
+elif numero_1==numero_2:
+     print ("ambos numero son iguales")
+else:
+        print ("numero 2 es mayor de numero 1")
+

@@ -1,0 +1,24 @@
+"""funciones  son las que pintan de amarillo
+moduloa
+def define o crea una funcion
+programacion  funcional  def
+es local y termina todo lo que tiene cuando termina
+parametro. """
+def mailval(correo): 
+    if '@' in correo:
+        print("El correo es válido.")
+    else:
+        print("El correo es inválido. Falta el símbolo '@'.")
+
+
+correo=input ("Ingrese un correo")
+mailval(correo) 
+
+#ahora como me enseñaros
+#parte declarativa
+def validae_mail():
+    if "@" in mail:
+        print
+
+#cuerpo principal
+
